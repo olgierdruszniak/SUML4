@@ -1,7 +1,7 @@
 import streamlit as st
 from app.predict import predict
 
-st.title("Iris Prediction")
+st.title("SOme Change")
 
 a = st.number_input("Sepal length", value=5.1)
 b = st.number_input("Sepal width", value=3.5)
